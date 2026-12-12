@@ -13,6 +13,7 @@ export const routes: Routes = [
   { path: '', component: HomeComponent },
   { path: 'contact', component: ContactComponent },
   { path: 'donate', component: DonateComponent },
+  { path: 'sponsor', component: DonateComponent },
   /* { path: 'thanks', component: DonateComponent }, */
   // { path: 'feed', component: FeedComponent }, // <-- not works as xml result :/
   { path: ':name', component: PostComponent },
@@ -20,7 +21,7 @@ export const routes: Routes = [
   { path: 'archive/:name/:subarchive', component: CategoryPostsComponent },
   { path: 'tag/:name', component: TagPostsComponent },
   { path: 'author/:name', component: AuthorPostsComponent },
-  
+
   { path: 'error/404', component: NotFoundComponent }, // for handy purpose
   { path: '**', component: NotFoundComponent }
 ];

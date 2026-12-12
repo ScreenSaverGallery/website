@@ -1,0 +1,7 @@
+@if(active() && imageSrc() && imageLoaded() && visible()) {
+<div class="campaign-container" (click)="close()">
+  <div class="image-container">
+    <img [src]="imageSrc()" [routerLink]="link()">
+  </div>
+</div>
+}

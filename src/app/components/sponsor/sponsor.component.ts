@@ -31,13 +31,13 @@ export class SponsorComponent {
     amounts: number[] = [10, 50, 100, 250, 500];
     sponsor: Sponsor = {
         interval: Interval.monthly,
-        amount: this.amounts[1]
+        amount: this.amounts[0] // default €10
     }
 
     setInterval(value: string): void {
         // reset to default amount if not in amounts (typically user set one-time custom)
         if (!this.amounts.includes(this.sponsor.amount)) {
-            this.sponsor.amount = this.amounts[1];
+            this.sponsor.amount = this.amounts[0];
         }
         switch (value) {
             case 'oneTime':
@@ -81,7 +81,7 @@ export class SponsorComponent {
             case 'year':
                 return 'Yearly';
             default:
-                return '';          
+                return '';
         }
     }
 }

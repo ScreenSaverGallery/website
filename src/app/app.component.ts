@@ -1,4 +1,8 @@
 import { Component, OnInit, ElementRef, OnDestroy, inject } from '@angular/core';
+// components
+import { CampaignComponent } from './components/campaign/campaign.component';
+import { MenuComponent } from './components/menu/menu.component';
+import { InfoSliderHorizontalComponent } from './components/info-slider-horizontal/info-slider-horizontal.component';
 // services
 // import { ThemeService } from './services/theme/theme.service';
 // import { SiteInfoService } from './services/site-info/site-info.service';
@@ -14,14 +18,13 @@ import { Subscription } from 'rxjs';
 import { Post } from '@tomaszatoo/ngx-wp-api';
 import { NgClass } from '@angular/common';
 import { RouterOutlet } from '@angular/router';
-import { MenuComponent } from './components/menu/menu.component';
-import { InfoSliderHorizontalComponent } from './components/info-slider-horizontal/info-slider-horizontal.component';
+
 
 @Component({
     selector: 'ssg-root',
     templateUrl: './app.component.html',
     styleUrls: ['./app.component.scss'],
-    imports: [NgClass, RouterOutlet, MenuComponent, InfoSliderHorizontalComponent]
+    imports: [NgClass, RouterOutlet, MenuComponent, InfoSliderHorizontalComponent, CampaignComponent]
 })
 export class AppComponent implements OnInit, OnDestroy {
 
@@ -95,7 +98,7 @@ export class AppComponent implements OnInit, OnDestroy {
         }
         this._getCurrentOfflineSaverSub.unsubscribe();
       },
-      error: (e: any) => console.error(e)        
+      error: (e: any) => console.error(e)
     });
 
     /* TODO: hot 🔥NEWS🔥 to slider */

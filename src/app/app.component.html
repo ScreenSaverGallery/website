@@ -1,5 +1,12 @@
 <div [ngClass]="{'theme': true, 'bw-theme': bwTheme}">
     <!-- <ssg-stars [color]="'white'"></ssg-stars> -->
+    <ssg-campaign
+      cid="ssg-needs-you"
+      [active]="true"
+      [closeFor]="0.1"
+      imageSrc="/assets/images/campaigns/ssg-sponsor-campaign.png"
+      link="/donate"
+    ></ssg-campaign>
     <router-outlet></router-outlet>
     <ssg-menu (opened)="menuAction($event)"></ssg-menu>
     <ssg-info-slider-horizontal [addItem]="addSliderItem" (selected)="sliderItemSelected($event)"></ssg-info-slider-horizontal>
