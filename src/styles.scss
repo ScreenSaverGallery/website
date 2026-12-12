@@ -131,6 +131,14 @@ $warn-color: var(--warn-color);
   z-index: 99999999;
 }
 
+/* material */
+.cdk-overlay-pane {
+  pointer-events: none !important;
+}
+.mat-mdc-snackbar-surface {
+  pointer-events: all !important;
+}
+
 * {
   box-sizing: border-box;
 }
