@@ -190,7 +190,7 @@ export class MenuComponent implements OnInit, AfterViewInit, OnDestroy {
     this.menuOpenedSub = this.menuService.opened.subscribe({
       next: (opened: boolean) => {
         if (opened) this.drawer.open();
-        if (!opened) this.drawer.close();
+        if (!opened && this.drawer) this.drawer.close();
       }
     })
   }
