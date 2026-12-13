@@ -1,9 +1,11 @@
 import { Component, input, signal, OnInit } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { ButtonComponent } from '../button/button.component';
+import { MatIconModule } from '@angular/material/icon';
 
 @Component({
   selector: 'ssg-campaign',
-  imports: [ RouterLink ],
+  imports: [ RouterLink, ButtonComponent, MatIconModule ],
   templateUrl: './campaign.component.html',
   styleUrl: './campaign.component.scss'
 })
@@ -35,10 +37,11 @@ export class CampaignComponent implements OnInit {
     }
   }
 
-  close(): void {
+  close(withInterest: boolean = false): void {
+    console.log('close with interest?', withInterest);
     // save time to storage
     const now = new Date().getTime();
-    localStorage.setItem(this.cid(), `${now}`);
+    localStorage.setItem(this.cid(), `${withInterest ? now + (24 * 60 * 60 * 1000) : now}`); // if with interest, than add 24h
     this.visible.set(false);
   }
 

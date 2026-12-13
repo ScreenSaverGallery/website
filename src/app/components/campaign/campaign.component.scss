@@ -7,6 +7,8 @@
   pointer-events: none;
   z-index: 999999;
 
+
+
   .campaign-container {
     width: 100%;
     height: 100svh;
@@ -16,6 +18,18 @@
     align-items: center;
     pointer-events: all;
     background-color: rgba(black, 0.5);
+    position: relative;
+
+    .close-container {
+      position: absolute;
+      top: 2em;
+      left: 50%;
+      transform: translateX(-50%);
+      ssg-button {
+        transform: scale(1.5);
+        color: white;
+      }
+    }
 
     .image-container {
       display: flex;

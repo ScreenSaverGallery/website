@@ -1,7 +1,12 @@
 @if(active() && imageSrc() && imageLoaded() && visible()) {
 <div class="campaign-container" (click)="close()">
+  <div class="close-container">
+    <ssg-button (click)="close()" type="icon">
+      <mat-icon>close</mat-icon>
+    </ssg-button>
+  </div>
   <div class="image-container">
-    <img [src]="imageSrc()" [routerLink]="link()">
+    <img [src]="imageSrc()" [routerLink]="link()" (click)="close(true)">
   </div>
 </div>
 }
