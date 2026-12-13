@@ -28,7 +28,7 @@ interface Sponsor {
 })
 export class SponsorComponent {
 
-    amounts: number[] = [10, 50, 100, 250, 500];
+    amounts: number[] = [5, 10, 50, 100, 250, 500];
     sponsor: Sponsor = {
         interval: Interval.monthly,
         amount: this.amounts[0] // default €10
