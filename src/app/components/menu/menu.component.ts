@@ -129,7 +129,7 @@ export class MenuComponent implements OnInit, AfterViewInit, OnDestroy {
     // site info
     const siteInfoSub: Subscription = this.siteInfoService.siteInfo.subscribe({
       next: (info: any) => {
-        console.log('get siteInfo', info);
+        // console.log('get siteInfo', info);
         if (info) {
           this.siteTitle = info.name;
           siteInfoSub.unsubscribe();

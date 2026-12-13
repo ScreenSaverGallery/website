@@ -38,7 +38,6 @@ export class CampaignComponent implements OnInit {
   }
 
   close(withInterest: boolean = false): void {
-    console.log('close with interest?', withInterest);
     // save time to storage
     const now = new Date().getTime();
     localStorage.setItem(this.cid(), `${withInterest ? now + (24 * 60 * 60 * 1000) : now}`); // if with interest, than add 24h

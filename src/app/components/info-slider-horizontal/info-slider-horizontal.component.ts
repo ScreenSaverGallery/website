@@ -27,7 +27,7 @@ export class InfoSliderHorizontalComponent {
   @Input() sliderItems: SliderItem[] = [];
 
   @Input() set addItem(item: SliderItem) {
-    console.log('addItem', item);
+    // console.log('addItem', item);
     if (item && !this._includesMessage(item, this.sliderItems)) {
       this.sliderItems.push(item);
       if (this.sliderItems.length === 1) {

@@ -107,7 +107,7 @@ export class AppComponent implements OnInit, OnDestroy {
     const today = Date.now();
     const period = 60 * (24 * 60 * 60 * 1000); // set to 60 days
     const queryDate = new Date(today - period).toISOString();
-    console.log('🔥 NEWS 🔥 queryDate', queryDate);
+    // console.log('🔥 NEWS 🔥 queryDate', queryDate);
     this._getLastNewsSub = this.wpService.getPosts(`categories=1&orderby=date&per_page=2&after=${queryDate}`).subscribe({
       next: (posts: Post[]) => {
         if (posts.length) {
@@ -140,7 +140,7 @@ export class AppComponent implements OnInit, OnDestroy {
   }
 
   menuAction(open: boolean): void {
-    console.log('menu is open?', open);
+    // console.log('menu is open?', open);
     if (open) {
       this.appElm.nativeElement.classList.add('active-menu');
     } else {
@@ -149,7 +149,7 @@ export class AppComponent implements OnInit, OnDestroy {
   }
 
   sliderItemSelected(item: SliderItem): void {
-    console.log('SLIDER ITEM SELECTED', item);
+    // console.log('SLIDER ITEM SELECTED', item);
     // close menu
     this.menuService.close();
   }
@@ -157,7 +157,7 @@ export class AppComponent implements OnInit, OnDestroy {
   private getOS(): string {
     let result: string;
     const app: string = navigator.userAgent;
-    console.log('navigator.userAgent', navigator.userAgent);
+    // console.log('navigator.userAgent', navigator.userAgent);
     if (app.indexOf('Win') != -1) result = 'Win';
     if (app.indexOf('Mac') != -1) result = 'Mac';
     if (app.indexOf('iPhone') != -1 || app.indexOf('iPod') != -1 || app.indexOf('iPad') != -1) result = 'iOS';
